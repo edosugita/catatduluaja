@@ -12,7 +12,6 @@ export interface ContentType {
   featuredLabel: string
   featuredTitle: string
   templates: readonly { h: string; p: string; links: { tokopedia: string; shopee: string; whatsapp: string } }[]
-  viewLink: string
   quote: string
   quoteDesc: string
   testimonialsLabel: string
