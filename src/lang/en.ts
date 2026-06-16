@@ -22,9 +22,33 @@ const en = {
   featuredLabel: "Featured Templates",
   featuredTitle: "Simple systems for a better life.",
   templates: [
-    { h: "Financial Planner", p: "Organize your income, expenses and savings with a clean intentional structure." },
-    { h: "Habit Tracker", p: "Designed to simplify daily planning and everyday decision making." },
-    { h: "Goal Setter", p: "Minimal layout focused on clarity and consistent progress." },
+    {
+      h: "Financial Planner",
+      p: "Organize your income, expenses and savings with a clean intentional structure.",
+      links: {
+        tokopedia: "https://tokopedia.com/...",
+        shopee: "https://shopee.co.id/...",
+        whatsapp: WHATSAPP_LINK
+      }
+    },
+    {
+      h: "Habit Tracker",
+      p: "Designed to simplify daily planning and everyday decision making.",
+      links: {
+        tokopedia: "https://tokopedia.com/...",
+        shopee: "https://shopee.co.id/...",
+        whatsapp: WHATSAPP_LINK
+      }
+    },
+    {
+      h: "Goal Setter",
+      p: "Minimal layout focused on clarity and consistent progress.",
+      links: {
+        tokopedia: "https://tokopedia.com/...",
+        shopee: "https://shopee.co.id/...",
+        whatsapp: WHATSAPP_LINK
+      }
+    }
   ],
   quote: '"What gets written down gets improved."',
   quoteDesc: "CatatDuluAja believes that meaningful change starts with awareness. Writing things down creates clarity, and clarity creates progress.",
