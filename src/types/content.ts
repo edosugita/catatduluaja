@@ -11,7 +11,7 @@ export interface ContentType {
   benefits: readonly { n: string; h: string; p: string }[]
   featuredLabel: string
   featuredTitle: string
-  templates: readonly { h: string; p: string; links: { tokopedia: string; shopee: string; whatsapp: string } }[]
+  templates: readonly { h: string; p: string; thumbnail: string; links: { tokopedia: string; shopee: string; whatsapp: string } }[]
   quote: string
   quoteDesc: string
   testimonialsLabel: string

@@ -14,21 +14,22 @@ export default function Templates({ t }: Props) {
           {t.templates.map((tpl, i) => (
             <FadeIn key={i} delay={i * 0.1}>
               <motion.div
-                className="border border-gray-200 bg-white rounded-xl overflow-hidden cursor-pointer"
+                className="border border-gray-200 bg-white rounded-xl overflow-hidden cursor-pointer h-full"
                 whileHover={{ y: -6, boxShadow: "0 16px 40px rgba(0,0,0,0.09)" }}
                 transition={{ duration: 0.3, ease: "easeOut" }}
               >
                 <div className="aspect-4/3 bg-gray-50 border-b border-gray-200 flex items-center justify-center">
-                  <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
-                    <rect x="12" y="8" width="36" height="44" rx="3" fill="white" stroke="#ddd" strokeWidth="1" />
-                    <rect x="18" y="18" width="24" height="1.5" rx=".75" fill="#e0e0e0" />
-                    <rect x="18" y="24" width="20" height="1.5" rx=".75" fill="#e0e0e0" />
-                    <rect x="18" y="30" width="16" height="1.5" rx=".75" fill="#e0e0e0" />
-                  </svg>
+                  <img
+                    src={`/products/${tpl.thumbnail}.webp`}
+                    alt={tpl.h}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-                <div className="p-6">
-                  <h3 className="text-base font-semibold mb-2">{tpl.h}</h3>
-                  <p className="text-sm text-gray-500 mb-5 leading-relaxed">{tpl.p}</p>
+                <div className="p-6 flex flex-col justify-between gap-5 min-h-56.25">
+                  <div>
+                    <h3 className="text-base font-semibold mb-2">{tpl.h}</h3>
+                    <p className="text-sm text-gray-500 leading-relaxed">{tpl.p}</p>
+                  </div>
                   <div className="flex gap-4 text-sm font-semibold">
                     <div className="flex flex-wrap gap-2">
                       {Object.entries(tpl.links).map(([name, url]) => (

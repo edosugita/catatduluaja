@@ -23,8 +23,9 @@ const en = {
   featuredTitle: "Simple systems for a better life.",
   templates: [
     {
-      h: "Financial Planner",
-      p: "Organize your income, expenses and savings with a clean intentional structure.",
+      h: "MoneyMap Starter",
+      p: "Organize your finances with a template designed to help you track expenses, manage budgets, and plan for your financial future.",
+      thumbnail: "moneymap_starter",
       links: {
         tokopedia: "https://tokopedia.com/...",
         shopee: "https://shopee.co.id/...",
@@ -32,8 +33,9 @@ const en = {
       }
     },
     {
-      h: "Habit Tracker",
-      p: "Designed to simplify daily planning and everyday decision making.",
+      h: "MoneyMap Pro",
+      p: "Get all the complete features to manage expenses, create budgets, and track your savings.",
+      thumbnail: "moneymap_pro",
       links: {
         tokopedia: "https://tokopedia.com/...",
         shopee: "https://shopee.co.id/...",
@@ -41,8 +43,9 @@ const en = {
       }
     },
     {
-      h: "Goal Setter",
-      p: "Minimal layout focused on clarity and consistent progress.",
+      h: "MoneyMap Advanced",
+      p: "Get all the complete features to manage expenses, create budgets, track your savings, and get more in-depth financial reports.",
+      thumbnail: "moneymap_advanced",
       links: {
         tokopedia: "https://tokopedia.com/...",
         shopee: "https://shopee.co.id/...",

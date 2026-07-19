@@ -23,8 +23,9 @@ const id = {
   featuredTitle: "Sistem sederhana untuk hidup yang lebih baik.",
   templates: [
     {
-      h: "Perencana Keuangan",
-      p: "Atur pendapatan, pengeluaran, dan tabunganmu dengan struktur yang bersih dan penuh niat.",
+      h: "MoneyMap Starter",
+      p: "Atur keuanganmu dengan template yang dirancang untuk membantu kamu melacak pengeluaran, mengelola anggaran, dan merencanakan masa depan finansial.",
+      thumbnail: "moneymap_starter",
       links: {
         tokopedia: "https://tokopedia.com/...",
         shopee: "https://shopee.co.id/...",
@@ -32,8 +33,9 @@ const id = {
       }
     },
     {
-      h: "Pelacak Kebiasaan",
-      p: "Dirancang untuk menyederhanakan perencanaan harian dan pengambilan keputusan.",
+      h: "MoneyMap Pro",
+      p: "Dapatkan semua fitur lengkap untuk mengelola pengeluaran, membuat anggaran, dan melacak tabunganmu.",
+      thumbnail: "moneymap_pro",
       links: {
         tokopedia: "https://tokopedia.com/...",
         shopee: "https://shopee.co.id/...",
@@ -41,8 +43,9 @@ const id = {
       }
     },
     {
-      h: "Penentu Tujuan",
-      p: "Tata letak minimal yang berfokus pada kejernihan dan kemajuan yang konsisten.",
+      h: "MoneyMap Advanced",
+      p: "Dapatkan semua fitur lengkap untuk mengelola pengeluaran, membuat anggaran, melacak tabunganmu, dan mendapatkan laporan keuangan yang lebih mendalam.",
+      thumbnail: "moneymap_advanced",
       links: {
         tokopedia: "https://tokopedia.com/...",
         shopee: "https://shopee.co.id/...",
